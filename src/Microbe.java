@@ -127,6 +127,6 @@ public class Microbe {
         if(alive){
             status = "alive";
         }
-        return name + " " + species + " " + generation + " " + energy + " " + size + " " + status;
+        return name + " | " + species + " | gen: " + generation + " | energy: " + energy + "| size: " + size + " | " + status;
     }
 }
