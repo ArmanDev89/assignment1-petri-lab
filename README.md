@@ -25,3 +25,5 @@ java -cp out PetriTests
 
 ## 5. AI use
 Claude Code explained task, reviewed Microbe.java, found species error and wrote template for README.md.
+
+Claude found mistakes in Petridish also.
