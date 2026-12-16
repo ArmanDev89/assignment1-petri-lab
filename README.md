@@ -27,3 +27,5 @@ java -cp out PetriTests
 Claude Code explained task, reviewed Microbe.java, found species error and wrote template for README.md.
 
 Claude found mistakes in Petridish also.
+
+Claude checked main and found mistakes in PetriTests.
